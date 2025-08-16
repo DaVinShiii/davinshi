@@ -1,0 +1,67 @@
+{% extends "base/base.html" %}
+
+{% block titulo %}
+    Veterinaria David
+{% endblock %}
+
+{% block contenido %}
+    <div style="text-align: center; font-family: Arial, sans-serif; padding: 20px;">
+        {% if user.is_superuser %}
+            <h1>Bienvenido, {{ user.username }}!</h1>
+
+            <h2>¡Holaaaa! Bienvenido a <strong>Veterinaria David</strong></h2>
+
+            <p><strong>¿Qué ofrecemos?</strong></p>
+            <ul style="text-align: left; margin-left: 40px; padding: 10px;">
+                <li>Consultas veterinarias</li>
+                <li>Cuidado dental y limpieza bucal</li>
+                <li>Cirugías y tratamientos avanzados</li>
+                <li>Hospitalización para animales</li>
+                <li>Rehabilitación física para animales</li>
+                <li>Asesoramiento nutricional y venta de alimentos</li>
+            </ul>
+
+            <hr style="border: 1px solid #000; width: 80%; margin: 20px auto;">
+            
+            <h3>Imágenes de nuestros servicios</h3>
+            <div style="margin-bottom: 20px;">
+                <img src="https://purina.cl/sites/default/files/styles/webp/public/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg.webp?itok=ABb-e6Ey" 
+                     alt="Veterinaria" style="max-width: 50%; height: auto; margin: 10px;">
+                <p>Consulta veterinaria para tus mascotas.</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <img src="https://escuelanimal.com/wp-content/uploads/2022/09/Curso-de-Fisioterapia-y-Rehabilitacion-Veterinaria.jpg" 
+                     alt="Veterinaria" style="max-width: 50%; height: auto; margin: 10px;">
+                <p>Rehabilitación veterinaria para animales.</p>
+            </div>
+
+        {% else %}
+            <h1>Bienvenido, No eres Administrador</h1>
+            <p><strong>¿Qué ofrecemos?</strong></p>
+            <ul style="text-align: left; margin-left: 40px; padding: 10px;">
+                <li>Consultas veterinarias</li>
+                <li>Cuidado dental y limpieza bucal</li>
+                <li>Cirugías y tratamientos avanzados</li>
+                <li>Hospitalización para animales</li>
+                <li>Rehabilitación física para animales</li>
+                <li>Asesoramiento nutricional y venta de alimentos</li>
+            </ul>
+
+            <hr style="border: 1px solid #000; width: 80%; margin: 20px auto;">
+            
+            <h3>Imágenes de nuestros servicios</h3>
+            <div style="margin-bottom: 20px;">
+                <img src="https://purina.cl/sites/default/files/styles/webp/public/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg.webp?itok=ABb-e6Ey" 
+                     alt="Veterinaria" style="max-width: 50%; height: auto; margin: 10px;">
+                <p>Consulta veterinaria para tus mascotas.</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <img src="https://escuelanimal.com/wp-content/uploads/2022/09/Curso-de-Fisioterapia-y-Rehabilitacion-Veterinaria.jpg" 
+                     alt="Veterinaria" style="max-width: 50%; height: auto; margin: 10px;">
+                <p>Rehabilitación veterinaria para animales.</p>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

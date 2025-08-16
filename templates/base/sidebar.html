@@ -1,0 +1,40 @@
+{% load static %}
+<ul class="navbar-nav bg-primary sidebar sidebar-light accordion" id="accordionSidebar">
+
+    <a class="sidebar-brand d-flex align-items-center justify-content-center" href="{% url 'index' %}">
+        <div class="sidebar-brand-icon">
+            <i class="fas fa-paw"></i>
+        </div>
+        <div class="sidebar-brand-text mx-2 text-uppercase font-weight-bold text-pri">Veterinaria David</div>
+    </a>
+
+    <hr class="sidebar-divider my-2">
+
+    <div class="sidebar-heading text-uppercase text-white">
+        Menú Principal
+    </div>
+
+    <li class="nav-item">
+        <a class="nav-link d-flex align-items-center text-white" href="{% url 'productos' %}">
+            <i class="fas fa-box fa-lg"></i>
+            <span class="ml-3">Productos</span>
+        </a>
+    </li>
+
+    {% if user.is_superuser %}
+    <li class="nav-item">
+        <a class="nav-link d-flex align-items-center text-white" href="{% url 'categorias' %}">
+            <i class="fas fa-th fa-lg"></i>
+            <span class="ml-3">Categorías</span>
+        </a>
+    </li>
+
+    {% endif %}
+
+    <hr class="sidebar-divider d-none d-md-block my-2">
+
+    <div class="text-center d-none d-md-inline">
+        <button class="rounded-circle border-0 bg-light" id="sidebarToggle"></button>
+    </div>
+
+</ul>
